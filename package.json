@@ -1,0 +1,14 @@
+{
+  "name": "damas-bet-mvp",
+  "version": "1.0.0",
+  "description": "MVP de jogo de damas 2D e 3D com sistema de apostas, carteira, afiliados e admin.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
